@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "2.3.47",
-  "notes": "1. 修复中英切换时光标在第一行列表闪烁的问题",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.47.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.47.apk"
+  "versionCode": 108,
+  "versionName": "2.3.48",
+  "notes": "1. 目录接口失败时自动切换蓝奏镜像域名，减少「目录接口返回异常」\n2. 报错信息带上 HTTP 状态，便于定位",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.48.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.48.apk"
 }
