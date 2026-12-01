@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "2.3.48",
-  "notes": "1. 目录接口失败时自动切换蓝奏镜像域名，减少「目录接口返回异常」\n2. 报错信息带上 HTTP 状态，便于定位",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.48.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.48.apk"
+  "versionCode": 109,
+  "versionName": "2.3.49",
+  "notes": "1. 英文界面顶栏「Remote Install」按钮按字宽自适应，投影上不再折成两行\n2. 修正多行英文文案（如二维码弹窗说明）会退回中文的问题",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.49.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.49.apk"
 }
