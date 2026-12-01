@@ -1,7 +1,5 @@
 {
-  "versionCode": 116,
-  "versionName": "2.3.56",
-  "notes": "1. 应用图标换成新版橙色蜜蜂标，桌面 / 应用列表里更统一\n2. App 顶栏 logo 同步换新（圆角、无金边）",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.56.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.56.apk"
+  "versionCode": 117,
+  "versionName": "2.3.57",
+  "notes": "1. 下载大文件时列表更跟手：进度只刷新那一行，不再整表重绘\n2. 列表滚动更省内存：行背景与按钮配色只在状态变化时重建\n3. 目录刷新与 ADB 探测改用共享后台线程，不再每次新建线程"
 }
