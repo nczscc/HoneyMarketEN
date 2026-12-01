@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "2.3.55",
-  "notes": "1. 中英反复切换不再反复请求目录接口：两种语言各缓存一份列表（10 分钟），切回来秒开、不联网\n2. 连按切换键会节流（1.2 秒内只认一次），切语言也不再重复查更新，降低被风控的概率",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.55.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.55.apk"
+  "versionCode": 116,
+  "versionName": "2.3.56",
+  "notes": "1. 应用图标换成新版橙色蜜蜂标，桌面 / 应用列表里更统一\n2. App 顶栏 logo 同步换新（圆角、无金边）",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.56.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.56.apk"
 }
