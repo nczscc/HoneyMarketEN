@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "2.3.51",
-  "notes": "1. 应用名改为 HoneyMarket，安装后在桌面/应用列表显示英文名（图标内仍保留「蜂蜜市场」）\n2. 全新应用图标",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.51.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.51.apk"
+  "versionCode": 112,
+  "versionName": "2.3.52",
+  "notes": "1. 更新应用图标（新版蜜蜂图形）\n2. 应用名保持 HoneyMarket",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.52.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.52.apk"
 }
