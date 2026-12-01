@@ -1,0 +1,7 @@
+{
+  "versionCode": 104,
+  "versionName": "2.3.44",
+  "notes": "1. 在线更新改为国内外双源：国内走 Gitee、国外走 GitHub，自动选择可用源",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.44.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.44.apk"
+}
