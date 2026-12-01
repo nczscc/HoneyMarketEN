@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "2.3.49",
-  "notes": "1. 英文界面顶栏「Remote Install」按钮按字宽自适应，投影上不再折成两行\n2. 修正多行英文文案（如二维码弹窗说明）会退回中文的问题",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.49.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.49.apk"
+  "versionCode": 110,
+  "versionName": "2.3.50",
+  "notes": "1. 英文界面顶栏「Remote Install」按钮按字宽自适应，投影上不再折成两行\n2. 修正多行英文文案（二维码弹窗说明、免责声明）被当成中文或出现字面换行符的问题",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.50.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.50.apk"
 }
