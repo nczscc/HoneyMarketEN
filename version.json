@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "2.3.52",
-  "notes": "1. 更新应用图标（新版蜜蜂图形）\n2. 应用名保持 HoneyMarket",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.52.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.52.apk"
+  "versionCode": 113,
+  "versionName": "2.3.53",
+  "notes": "1. 去掉顶栏 logo 外围的金色描边框，图标本体改为圆角\n2. 顶栏「↑↓ 选择 OK 下载」提示文字提亮一档，投影上更清楚",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.53.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.53.apk"
 }
