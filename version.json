@@ -1,5 +1,7 @@
 {
   "versionCode": 117,
   "versionName": "2.3.57",
-  "notes": "1. 下载大文件时列表更跟手：进度只刷新那一行，不再整表重绘\n2. 列表滚动更省内存：行背景与按钮配色只在状态变化时重建\n3. 目录刷新与 ADB 探测改用共享后台线程，不再每次新建线程"
+  "notes": "1. 下载大文件时列表更跟手：进度只刷新那一行，不再整表重绘\n2. 列表滚动更省内存：行背景与按钮配色只在状态变化时重建\n3. 目录刷新与 ADB 探测改用共享后台线程，不再每次新建线程",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.57.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.57.apk"
 }
