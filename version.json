@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "2.3.53",
-  "notes": "1. 去掉顶栏 logo 外围的金色描边框，图标本体改为圆角\n2. 顶栏「↑↓ 选择 OK 下载」提示文字提亮一档，投影上更清楚",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.53.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.53.apk"
+  "versionCode": 114,
+  "versionName": "2.3.54",
+  "notes": "1. 顶栏 logo 与品牌名改为组内垂直居中，图标顶边与文字顶边对齐（去掉字体留白影响）",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.54.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.54.apk"
 }
