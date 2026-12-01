@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "2.3.45",
-  "notes": "1. 中英切换改为遥控器确认键（左右键恢复为焦点导航）",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.45.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.45.apk"
+  "versionCode": 106,
+  "versionName": "2.3.46",
+  "notes": "1. 状态行去掉应用数量与更新时间（中英文均不显示）",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.46.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.46.apk"
 }
