@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "2.3.46",
-  "notes": "1. 状态行去掉应用数量与更新时间（中英文均不显示）",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.46.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.46.apk"
+  "versionCode": 107,
+  "versionName": "2.3.47",
+  "notes": "1. 修复中英切换时光标在第一行列表闪烁的问题",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.47.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.47.apk"
 }
