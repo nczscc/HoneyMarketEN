@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "2.3.60",
-  "notes": "1. 顶栏 ADB 状态会自己刷新了：先去开 App、再去系统里打开 ADB，切回来 5 秒内自己变绿，不用手动刷新\n2. 授权后可自动打开系统 ADB：在电脑上执行一次 adb shell pm grant com.honeymarket.app android.permission.WRITE_SECURE_SETTINGS，之后每次启动 App 会自己把系统调试打开",
-  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.60.apk",
-  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.60.apk"
+  "versionCode": 121,
+  "versionName": "2.3.61",
+  "notes": "1. 修掉「授权后自动开 ADB」彻底不生效的问题：清单里漏声明 WRITE_SECURE_SETTINGS，导致电脑上执行 pm grant 直接报 has not requested permission，权限永远拿不到\n2. 现在电脑上执行一次 adb shell pm grant com.honeymarket.app android.permission.WRITE_SECURE_SETTINGS，之后启动 App 就能自己把系统「ADB 调试」打开\n3. 启动时先探端口再动手：ADB 本来就连得上就不写系统设置，避免白白重启一次 adbd",
+  "apkUrl": "https://gitee.com/uncu/honeymarket/raw/main/HoneyMarket-2.3.61.apk",
+  "apkUrlIntl": "https://raw.githubusercontent.com/nczscc/HoneyMarketEN/main/HoneyMarket-2.3.61.apk"
 }

@@ -1,10 +1,10 @@
 # HoneyMarket · Android TV App Store（蜂蜜市场）
 
-Android TV / 投影应用市场 App（包名 **`com.honeymarket.app`**，应用名 **`HoneyMarket`**，当前版本 **v2.3.60 / versionCode 120**）。数据源是**蓝奏云分享链接**。v1.2.0 起电视端界面是 **Android 原生控件**，不再使用 WebView / HTML / JS；v1.2.1 起手机扫码改源页与本地 `ApiServer` 也已删除，换源只能改 `Store.java` 常量后重新打包。用户在电视上浏览 / 下载 / 安装 APK，**不依赖电脑、不依赖外部服务器**。
+Android TV / 投影应用市场 App（包名 **`com.honeymarket.app`**，应用名 **`HoneyMarket`**，当前版本 **v2.3.61 / versionCode 121**）。数据源是**蓝奏云分享链接**。v1.2.0 起电视端界面是 **Android 原生控件**，不再使用 WebView / HTML / JS；v1.2.1 起手机扫码改源页与本地 `ApiServer` 也已删除，换源只能改 `Store.java` 常量后重新打包。用户在电视上浏览 / 下载 / 安装 APK，**不依赖电脑、不依赖外部服务器**。
 
 核心价值：解决电视（尤其雷鸟等）上直接下载蓝奏云文件时常见的「安装包不完整 / 被拦截」问题——App 内自带解析服务，把蓝奏直链在电视本地解出，再自下载、自校验、自安装。
 
-**下载安装包**：[v2.3.60 Release](https://github.com/nczscc/HoneyMarket/releases/tag/v2.3.60) · 直链 [`HoneyMarket-2.3.60.apk`](https://github.com/nczscc/HoneyMarket/releases/download/v2.3.60/HoneyMarket-2.3.60.apk)
+**下载安装包**：[v2.3.61 Release](https://github.com/nczscc/HoneyMarket/releases/tag/v2.3.61) · 直链 [`HoneyMarket-2.3.61.apk`](https://github.com/nczscc/HoneyMarket/releases/download/v2.3.61/HoneyMarket-2.3.61.apk)
 
 ---
 
@@ -48,7 +48,7 @@ HoneyMarket/
 │   │   ├── res/                     # 图标 / banner / 样式
 │   │   │   └── drawable-nodpi/ic_mark.png  # 旧版 favicon 恢复的角标
 │   │   ├── build.sh                 # 构建脚本（Windows 版，见下）
-│   │   └── AndroidManifest.xml      # versionCode=120 / versionName=2.3.60
+│   │   └── AndroidManifest.xml      # versionCode=121 / versionName=2.3.61
 │   ├── dist/                        # 历史产物目录（新构建不再写这里）
 │   └── tvstore.keystore             # 签名密钥（本地构建用，见「安全说明」）
 └── docs/
@@ -245,6 +245,7 @@ private void spText(TextView t, float v) {
 | 2026-10-28 | 开机首启必报 `ERR_FILE_NOT_FOUND`，重启就好 | WebView 冷启动竞态：`handlePageError` 改为最多 6 次递增退避重试（400→2400ms）+ `loadUrl` 前 350ms 延迟 |
 | 2026-11-22 | v1.1.7 起正常页面也周期性刷新（白屏自愈误杀） | v1.1.8：看门狗不再只靠页面 JS `setInterval` 心跳；TV ROM 节流定时器时改为原生 `evaluateJavascript` 主动探活，连续 2 次无回应才重建 |
 | 2026-11-22 | 刷新完过一会还是卡死，WebView 路线治标不治本 | **v1.2.0**：彻底移除 WebView / JSBridge / 心跳看门狗，电视端列表改为原生 `ListView` + 遥控器焦点，数据直接走 `Store.apps()` |
+| 2026-12-11 | v2.3.60 的「自动开 ADB」在极米投影上一装就废：电脑执行 `pm grant` 直接报 `has not requested permission` | **v2.3.61**：根因是清单漏声明 `WRITE_SECURE_SETTINGS`（属 development 级权限，不声明则 shell 无法授予），补上后 `pm grant` 一次即生效。实测该机型 `adb_enabled` 写入确实会拉起 / 关掉 adbd，命令有效。另把 `autoEnableAdbOnce()` 改成先探 127.0.0.1:5555 再动手：ADB 本来就连得上就不写系统设置，避免白重启一次 adbd |
 | 2026-12-11 | 先开 App、再去系统里打开 ADB，切回来顶栏一直挂「ADB 未开启」，得手动刷新 | **v2.3.60**：`refreshAdbState()` 原来只在 onCreate / 列表加载完各探一次 → 新增前台轮询 `startAdbPoll()`（未就绪 5 秒、就绪后 60 秒复查，onPause 停掉）；另加 `autoEnableAdbOnce()`：若已被授予 `WRITE_SECURE_SETTINGS`，冷启动时自动把系统 ADB 打开（只试一次，不反复强开） |
 | 2026-12-02 | 装到电视上后中英文切换时列表高度会变（投影上复现不了） | **v2.3.59**：根因是 Latin / CJK 字体行高不同（Roboto ≈1.17em vs Noto Sans CJK ≈1.48em）。投影默认 sans-serif 本身覆盖中文，两种文字一样高；电视默认拉丁字体、中文走 fallback，中文界面顶栏高十几像素、每行高几像素。新增 `lockLineHeight()`：用两种代表文本各量一次取高者做 minHeight，顶栏标题/副标题/状态、列头、行内各格全部锁死 |
 | 2026-12-01 | 中文免责声明正文只占半屏，按钮上方留一大片空白（卡片高度写死 90vmin） | **v2.3.58**：新增 `shrinkDisclaimerCard()`，按子 View 实测高度 + 正文自然高度算出「刚好放下」的高度，取 min(90vmin)；中英两版按钮都紧跟正文，正文超长时仍压字号到一屏、超上限才滚动 |
